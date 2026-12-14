@@ -6,10 +6,10 @@ excerpt: 'Keyword: Ubiquitous Computing, Smart Glasses, Acoustic Sensing, Deep L
 date: 2026-11-17
 venue: 'ACM Transactions on Computing for Healthcare (ACM HEALTH)'
 paperurl: 'https://doi.org/10.1145/3864024'
-citation: '<u>Ke Li</u>, Roy Xiao, Elizabeth McGonagle, Pieter Boek, James Heaton, Tessa Hadlock, and Cheng Zhang. 2026. EMOTE: Quantification of Facial Asymmetries using Inaudible Acoustic Sensing on Smart Glasses. <i>ACM Trans. Comput. Healthcare (Just Accepted)</i>.'
+citation: '<u>Ke Li</u>, Roy Xiao, Elizabeth McGonagle, Pieter Boek, James Heaton, Tessa Hadlock, and Cheng Zhang. 2026. EMOTE: Quantification of Facial Asymmetries using Inaudible Acoustic Sensing on Smart Glasses. <i>ACM Trans. Comput. Healthcare</i> 8, 2, Article 42 (April 2027), 27 pages.'
 teaser_gif: /files/pubs/emote.png
 ---
-<!--Selected Media Coverage:-->
+Selected Media Coverage: [Cornell Chronicle](https://news.cornell.edu/stories/2026/12/side-tracked-smartglasses-use-sound-assess-facial-paralysis)
 
 Keyword: Ubiquitous Computing, Smart Glasses, Acoustic Sensing, Deep Learning, Facial Landmarks, Facial Asymmetry Quantification, eFACE Score
 
